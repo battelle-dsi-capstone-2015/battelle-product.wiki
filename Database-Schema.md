@@ -1,17 +1,20 @@
 ## Basic Schema
-### SOURCE TABLES
+
+### Source tables
 * src_engineeringvillage
 * src_ieee
 * src_scopus
 * src_ini
 * src_all
 * src_all_doi
-### CORPUS TABLES
+
+### Corpus tables
 * word
 * doc
 * docword
 * bigram
-### MODEL TABLES
+
+### Model tables
 * topic
 * doctopic
 * doctopic_long

@@ -1,7 +1,7 @@
 ## Basic Schema
 
 ### Source tables
-These tables contain the imported source files, which have been converted from CSV and Excel format using a various scripts and techniques. The `src_all` and `src_all_doc` tables merge the other tables, using a reduced and standard set of columns. The `src_all_doi` table only pulls in sources that have a DOI field. 
+These tables contain the imported source files, which have been converted from CSV and Excel format using a various scripts and techniques. The `src_all` and `src_all_doc` tables merge the other tables, using a reduced and standard set of columns. The `src_all_doi` table only pulls in sources that have a DOI field. The other tables preserve the columns of their source files.
 * src_engineeringvillage
 * src_ieee
 * src_scopus
